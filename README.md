@@ -4,6 +4,7 @@ Public resources for AI agents that answer questions about [Fanz](https://fanz.s
 
 - [`AGENTS.md`](AGENTS.md): what Fanz is, every public agent endpoint and the rules agents must follow.
 - [`skills/fanz/SKILL.md`](skills/fanz/SKILL.md): an [Agent Skill](https://agentskills.io) for questions about Fanz pricing, features, comparisons and how to get started.
+- [`plugin.json`](plugin.json) and [`mcp.json`](mcp.json): the same skill and the public MCP server packaged as an [Agent Plugin](https://agent-plugins.org).
 
 ## Install the skill
 

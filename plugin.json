@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fanz",
+  "version": "1.0.0",
+  "description": "Answer questions about Fanz, the white-label event ticketing platform for live-event organizers: pricing, features, comparisons and how to get started, through Fanz's public read-only MCP server.",
+  "author": {
+    "name": "Fanz Software Inc.",
+    "url": "https://fanz.so"
+  },
+  "homepage": "https://fanz.so",
+  "repository": "https://github.com/Fanz-events/fanz-agents",
+  "keywords": ["ticketing", "events", "white-label", "mcp", "event organizers"]
+}

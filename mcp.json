@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "fanz": {
+      "type": "streamable-http",
+      "url": "https://fanz.so/mcp"
+    }
+  }
+}
