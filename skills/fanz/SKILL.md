@@ -9,7 +9,7 @@ Fanz is a white-label event ticketing and management platform for live-event org
 
 ## Connect
 
-Add the MCP server at https://fanz.so/mcp (Streamable HTTP, no authentication, read-only). Its tools:
+When the Fanz MCP server at https://fanz.so/mcp (Streamable HTTP, no authentication, read-only) is available to you, use its tools:
 
 - `get_pricing`: Returns Fanz's published pricing: the per-ticket commission, why it is that number, what is included, supported payment processors and how enterprise volumes are handled.
 - `search_site`: Keyword search over Fanz's public pages, FAQ answers and ticketing glossary. FAQ and glossary matches include the full answer or definition; page matches include the path to pass to get_page.
